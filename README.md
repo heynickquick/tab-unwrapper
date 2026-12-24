@@ -2,7 +2,7 @@
 
 A free Agent Skills pack by Nick Quick / [Co-Write with AI](https://articles.cowritewithai.com/).
 
-Turn the tabs you meant to revisit and the bookmarks you forgot into something you can actually use. Tab Unwrapper identifies repeatable writing techniques, builds reusable skills, and separates concrete actions from items you can leave behind. It never closes tabs or deletes bookmarks.
+Turn the tabs you meant to revisit and the bookmarks you forgot into something you can actually use. Tab Unwrapper identifies repeatable writing techniques, builds reusable skills, and separates concrete actions from items you can leave behind. It can close the tabs it has dealt with if you ask, and it saves a list of them first. It never deletes bookmarks.
 
 ## Install
 
@@ -22,15 +22,21 @@ The installer requires Node.js/npm and network access. See [skills CLI](https://
 
 ## Try it
 
-Ask your agent: "Use Tab Unwrapper on these selected tabs or bookmarks. Turn the most useful recurring writing technique into a reusable skill and test it."
+**Your whole browser.** In Chrome, press Ctrl+Shift+D (Cmd+Shift+D on a Mac) to save every open tab in the window to a bookmark folder. Repeat for each window. Then tell your agent:
 
-If the agent has an authorized browser connector, it can review the tabs you explicitly select. Otherwise paste links, export a bookmark folder, or share excerpts. No browser extension, browser history access, or data upload is built into this pack. A link alone does not prove a page is accessible.
+> Use Tab Unwrapper on my Chrome browser. Look through all of my saved bookmarks and any open tabs you can see. Skip anything private. Turn the strongest idea into a working skill, test it, and install it. Then close the tabs you've dealt with, if you can, and give me a list.
 
-Start with 5–15 items. The output is a Build / Do / Discard / Blocked decision table, one or more portable SKILL.md files, and a sample test. Your agent should not change your drafts, close tabs, publish, or install additional tools without your permission.
+**One topic.** Give your agent 5 to 15 tabs, a bookmark folder, links, or excerpts and ask for the same thing.
+
+The output is a Build / Do / Discard / Blocked decision table, one or more portable SKILL.md files, and a sample test. Large collections are handled in batches, and your agent should tell you what it hasn't reviewed yet.
+
+### What it can see
+
+Reading your bookmarks requires an agent that can read files on your computer. Without that, export them from Chrome's Bookmark manager and share the file. Seeing or closing open tabs requires a browser connector, and some connectors only see tabs you share with them.
+
+The skill tells your agent to skip email, banking, and account pages, and to stay out of your browsing history and saved passwords. It contains no code that uploads data, but your agent sends what it reads to its AI provider as usual.
 
 The companion Make It Tangible skill is a working starting point for explaining abstract ideas. Ask your agent to use it on an actual paragraph. It suggests a concrete example, analogy, and visual explanation, including limitations; if the writing is already clear, it recommends no change.
-
-Inspired by [Stiles Dichter's doomscroll-agent](https://github.com/stidic/doomscroll-agent), which converts saved reels into skills. This is an independently authored writing-focused workflow.
 
 No API keys or accounts are included. Your agent's existing authorization and model usage limits apply.
 
